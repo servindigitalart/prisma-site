@@ -56,15 +56,20 @@
     "source": "tmdb"
   },
   "prisma_palette": {
-    "primary": "Violeta Cin\u00e9tico",
-    "rank": 0.117,
+    "primary": "azul_nocturno",
     "secondary": [
-      "Azul Nocturno",
-      "Naranja Apocal\u00edptico",
-      "Rojo Pasional",
-      "Verde Dist\u00f3pico"
+      "titanio_mecanico",
+      "blanco_polar"
     ],
+    "rank": 0.85,
     "mode": "color",
-    "source": "tmdb"
+    "source": "cultural_memory",
+    "temperatura_emocional": "frio_melancolico",
+    "ritmo_visual": "lento_contemplativo",
+    "grado_abstraccion_visual": "estilizado"
+  },
+  "tmdb_rating": 6.5,
+  "media": {
+    "poster_path": "/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg"
   }
 }

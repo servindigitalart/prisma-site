@@ -61,15 +61,19 @@
   },
   "color_narrative": "Soft pastels and powdered light shape a delicate, ornamental visual world.",
   "prisma_palette": {
-    "primary": "Amarillo L\u00fadico",
-    "rank": 0.015,
+    "primary": "purpura_onirico",
     "secondary": [
-      "\u00c1mbar Des\u00e9rtico",
-      "Naranja Apocal\u00edptico",
-      "Rojo Pasional",
-      "Verde Lima"
+      "ambar_desertico"
     ],
+    "rank": 0.85,
     "mode": "color",
-    "source": "tmdb"
+    "source": "cultural_memory",
+    "temperatura_emocional": "frio_melancolico",
+    "ritmo_visual": "lento_contemplativo",
+    "grado_abstraccion_visual": "estilizado"
+  },
+  "tmdb_rating": 6.7,
+  "media": {
+    "poster_path": "/cybXGmv8Rjd5Os8Xml6YxMBQ0Zt.jpg"
   }
 }
