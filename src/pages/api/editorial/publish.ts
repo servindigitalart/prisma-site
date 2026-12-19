@@ -3,7 +3,8 @@ import { createServiceClient } from '../../../lib/db/client';
 import { generateArticleSlug, estimateReadingTime } from '../../../lib/seo/editorial';
 
 // Simple API key auth — content engine sends this header
-const PRISMA_API_SECRET = import.meta.env.PRISMA_INTERNAL_SECRET || '[REDACTED]';
+// Secret comes only from the environment (PRISMA_INTERNAL_SECRET). If unset, every request is rejected (fail closed).
+const PRISMA_API_SECRET = import.meta.env.PRISMA_INTERNAL_SECRET;
 
 export const POST: APIRoute = async ({ request }) => {
   // Auth check

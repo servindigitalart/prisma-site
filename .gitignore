@@ -34,3 +34,30 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# ── Phase 4/R1 (2026-12-19): secrets & local artifacts ────────────────────────
+# Any env file variant; the documented template stays tracked
+.env.*
+!.env.example
+# Key / credential material
+*.pem
+*.key
+*.p12
+*.pfx
+.secrets/
+secrets/
+# Supabase CLI link state (project ref, pooler URL)
+supabase/.temp/
+# Database dumps and local backup / preservation artifacts
+*.dump
+*.sql.gz
+*.pgdump
+*.bundle
+backups/
+# Editor / agent local settings
+.claude/settings.local.json
+.vscode/settings.json
+# Temporary files
+*.tmp
+*.swp
+*~
